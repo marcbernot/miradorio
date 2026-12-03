@@ -1,0 +1,247 @@
+{
+  "mirador_state": {
+    "catalog": [
+      {
+        "manifestId": "https://iiif.digitalniknihovna.cz/mzk/uuid:341b8535-248c-43ae-a08f-7096fa1d4d80"
+      },
+      {
+        "manifestId": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00059963/manifest"
+      }
+    ],
+    "companionWindows": {
+      "cw-73f97207-278a-4f06-91fd-0897eb14a7a3": {
+        "content": "info",
+        "default": true,
+        "id": "cw-73f97207-278a-4f06-91fd-0897eb14a7a3",
+        "position": "left"
+      },
+      "cw-dbc075c8-9348-431e-aee0-93f8f0886233": {
+        "content": "thumbnailNavigation",
+        "default": true,
+        "id": "cw-dbc075c8-9348-431e-aee0-93f8f0886233",
+        "position": "off"
+      },
+      "cw-ae86c9c2-e6a8-4b49-b801-da0e3d822e49": {
+        "content": "info",
+        "default": true,
+        "id": "cw-ae86c9c2-e6a8-4b49-b801-da0e3d822e49",
+        "position": "left"
+      },
+      "cw-ea55edab-8195-4f6f-bad8-e8660cacdb97": {
+        "content": "thumbnailNavigation",
+        "default": true,
+        "id": "cw-ea55edab-8195-4f6f-bad8-e8660cacdb97",
+        "position": "off"
+      }
+    },
+    "elasticLayout": {
+      "window-ac119c4f-c9a0-452a-bc23-542c1df387ba": {
+        "windowId": "window-ac119c4f-c9a0-452a-bc23-542c1df387ba",
+        "height": 400,
+        "width": 480,
+        "x": 200,
+        "y": 200
+      },
+      "window-1b1b146c-97d5-4b1e-a937-1e688b7265fe": {
+        "windowId": "window-1b1b146c-97d5-4b1e-a937-1e688b7265fe",
+        "height": 400,
+        "width": 480,
+        "x": 230,
+        "y": 250
+      }
+    },
+    "layers": {},
+    "manifests": {},
+    "viewers": {
+      "window-ac119c4f-c9a0-452a-bc23-542c1df387ba": {
+        "flip": false,
+        "rotation": 0,
+        "x": 729,
+        "y": 1221,
+        "zoom": 0.0011837110316102338
+      },
+      "window-1b1b146c-97d5-4b1e-a937-1e688b7265fe": {
+        "flip": false,
+        "rotation": 0,
+        "x": 304,
+        "y": 245,
+        "zoom": 0.005259583226753751
+      }
+    },
+    "windows": {
+      "window-ac119c4f-c9a0-452a-bc23-542c1df387ba": {
+        "canvasId": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00059963/canvas/9",
+        "collectionIndex": 0,
+        "companionAreaOpen": true,
+        "companionWindowIds": [
+          "cw-73f97207-278a-4f06-91fd-0897eb14a7a3",
+          "cw-dbc075c8-9348-431e-aee0-93f8f0886233"
+        ],
+        "draggingEnabled": true,
+        "highlightAllAnnotations": false,
+        "id": "window-ac119c4f-c9a0-452a-bc23-542c1df387ba",
+        "manifestId": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00059963/manifest",
+        "maximized": false,
+        "rangeId": null,
+        "rotation": null,
+        "selectedAnnotations": {},
+        "sideBarOpen": false,
+        "sideBarPanel": "info",
+        "thumbnailNavigationId": "cw-dbc075c8-9348-431e-aee0-93f8f0886233",
+        "view": "single",
+        "visibleCanvases": [
+          "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00059963/canvas/9"
+        ]
+      },
+      "window-1b1b146c-97d5-4b1e-a937-1e688b7265fe": {
+        "canvasId": "https://iiif.digitalniknihovna.cz/mzk/uuid:341b8535-248c-43ae-a08f-7096fa1d4d80/canvases/0",
+        "collectionIndex": 0,
+        "companionAreaOpen": true,
+        "companionWindowIds": [
+          "cw-ae86c9c2-e6a8-4b49-b801-da0e3d822e49",
+          "cw-ea55edab-8195-4f6f-bad8-e8660cacdb97"
+        ],
+        "draggingEnabled": true,
+        "highlightAllAnnotations": false,
+        "id": "window-1b1b146c-97d5-4b1e-a937-1e688b7265fe",
+        "manifestId": "https://iiif.digitalniknihovna.cz/mzk/uuid:341b8535-248c-43ae-a08f-7096fa1d4d80",
+        "maximized": false,
+        "rangeId": null,
+        "rotation": null,
+        "selectedAnnotations": {},
+        "sideBarOpen": false,
+        "sideBarPanel": "info",
+        "thumbnailNavigationId": "cw-ea55edab-8195-4f6f-bad8-e8660cacdb97",
+        "view": "single",
+        "visibleCanvases": [
+          "https://iiif.digitalniknihovna.cz/mzk/uuid:341b8535-248c-43ae-a08f-7096fa1d4d80/canvases/0"
+        ]
+      }
+    },
+    "workspace": {
+      "allowNewWindows": true,
+      "draggingEnabled": true,
+      "height": 5000,
+      "id": "1de9786c-80df-4786-bc04-9986e885dd51",
+      "isWorkspaceAddVisible": false,
+      "showZoomControls": true,
+      "type": "mosaic",
+      "viewportPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "width": 5000,
+      "windowIds": [
+        "window-ac119c4f-c9a0-452a-bc23-542c1df387ba",
+        "window-1b1b146c-97d5-4b1e-a937-1e688b7265fe"
+      ],
+      "focusedWindowId": "window-1b1b146c-97d5-4b1e-a937-1e688b7265fe",
+      "layout": {
+        "type": "split",
+        "direction": "row",
+        "children": [
+          "window-ac119c4f-c9a0-452a-bc23-542c1df387ba",
+          "window-1b1b146c-97d5-4b1e-a937-1e688b7265fe"
+        ],
+        "splitPercentages": [
+          50,
+          50
+        ]
+      }
+    }
+  },
+  "views": [
+    {
+      "window": 1,
+      "window_id": "window-ac119c4f-c9a0-452a-bc23-542c1df387ba",
+      "focused": false,
+      "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00059963/manifest",
+      "manifest_label": "Pius II., Papst: Pii. II. Pontificis Maximi. Historia Rervm Vbiqve Gestarvm Locorvmqve Descriptione Non Finita Asia Minor Incipit",
+      "view": "single",
+      "canvases": [
+        {
+          "index": 9,
+          "id": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00059963/canvas/9",
+          "label": "2r (0009)",
+          "canvas_size": [
+            3282,
+            4937
+          ],
+          "visible": true,
+          "region": [
+            307,
+            822,
+            845,
+            797
+          ],
+          "whole_page": false,
+          "canvas_fragment": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00059963/canvas/9#xywh=307,822,845,797",
+          "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00059963_00009/full/full/0/default.jpg",
+          "image_size": [
+            3282,
+            4937
+          ],
+          "image_region": [
+            307,
+            822,
+            845,
+            797
+          ],
+          "image_service": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00059963_00009",
+          "iiif_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00059963_00009/307,822,845,797/full/0/default.jpg",
+          "iiif_full_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00059963_00009/full/full/0/default.jpg"
+        }
+      ],
+      "zoom": 0.0011837110316102338,
+      "rotation": 0,
+      "flip": false,
+      "measured": "openseadragon"
+    },
+    {
+      "window": 2,
+      "window_id": "window-1b1b146c-97d5-4b1e-a937-1e688b7265fe",
+      "focused": true,
+      "manifest": "https://iiif.digitalniknihovna.cz/mzk/uuid:341b8535-248c-43ae-a08f-7096fa1d4d80",
+      "manifest_label": "Historia rerum ubique gestarum",
+      "view": "single",
+      "canvases": [
+        {
+          "index": 1,
+          "id": "https://iiif.digitalniknihovna.cz/mzk/uuid:341b8535-248c-43ae-a08f-7096fa1d4d80/canvases/0",
+          "label": "[1r] (normalPage)",
+          "canvas_size": [
+            1000,
+            1000
+          ],
+          "visible": true,
+          "region": [
+            209,
+            156,
+            190,
+            179
+          ],
+          "whole_page": false,
+          "canvas_fragment": "https://iiif.digitalniknihovna.cz/mzk/uuid:341b8535-248c-43ae-a08f-7096fa1d4d80/canvases/0#xywh=209,156,190,179",
+          "image": "https://api.kramerius.mzk.cz/search/iiif/uuid:a1f816b4-204b-4479-8397-9b45f93c3921/full/full/0/default.jpg",
+          "image_size": [
+            4160,
+            6047
+          ],
+          "image_region": [
+            319,
+            941,
+            1150,
+            1085
+          ],
+          "image_service": "https://api.kramerius.mzk.cz/search/iiif/uuid:a1f816b4-204b-4479-8397-9b45f93c3921",
+          "iiif_url": "https://api.kramerius.mzk.cz/search/iiif/uuid:a1f816b4-204b-4479-8397-9b45f93c3921/319,941,1150,1085/full/0/default.jpg",
+          "iiif_full_url": "https://api.kramerius.mzk.cz/search/iiif/uuid:a1f816b4-204b-4479-8397-9b45f93c3921/full/full/0/default.jpg"
+        }
+      ],
+      "zoom": 0.005259583226753751,
+      "rotation": 0,
+      "flip": false,
+      "measured": "openseadragon"
+    }
+  ]
+}
