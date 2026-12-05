@@ -1,0 +1,7 @@
+name: my-environment
+channels:
+  - https://prefix.dev/emscripten-forge-4x
+  - https://prefix.dev/conda-forge
+dependencies:
+  - xeus-python # A Jupyter kernel for Python
+  - anywidget
